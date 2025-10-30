@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category Review App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Home Screen -->
+  <div id="home" class="screen">
+    <h1>Welcome</h1>
+    <div class="button-container">
+      <button id="start">Start</button>
+      <button id="Info">Info</button>
+    </div>
+  </div>
+
+  <!-- Review Screen -->
+  <div id="StartaReview" class="screen">
+    <h2>Submit Your Review</h2>
+
+    <!-- Category Selection -->
+    <select id="category">
+      <option value="">Select Category</option>
+      <option value="Misc">Misc</option>
+      <option value="Food">Food</option>
+      <option value="People">People</option>
+    </select>
+
+    <!-- Item Selection -->
+    <select id="itemSelect">
+      <option value="">Select Item</option>
+    </select>
+
+    <!-- Review Textarea -->
+    <textarea id="inputBox" placeholder="Write your review here..."></textarea>
+
+    <!-- Rating Stars -->
+    <div id="stars">
+      <span id="star1" class="star">★</span>
+      <span id="star2" class="star">★</span>
+      <span id="star3" class="star">★</span>
+      <span id="star4" class="star">★</span>
+      <span id="star5" class="star">★</span>
+    </div>
+    <p id="statusLabel">Rate it!</p>
+    <button id="ClearReviewStars">Clear Stars</button>
+
+    <div class="button-container">
+      <button id="submitbutn">Submit</button>
+      <button id="HomeFromMain">Home</button>
+    </div>
+
+    <!-- Previous Reviews Section -->
+    <h3>Previous Reviews</h3>
+    <div id="reviewResults"></div>
+    <p id="selectedReviewComment"></p>
+  </div>
+
+  <!-- Info Screen -->
+  <div id="Information" class="screen">
+    <h2>Information Page</h2>
+    <p>This is a demo review app with category-specific items. Choose a category, select an item, write your review, rate it, and see previous reviews!</p>
+    <div class="button-container">
+      <button id="button1">Home</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
